@@ -1,0 +1,6 @@
+streamlit==1.65.0
+pandas==2.3.3
+
+# Only needed for the optional language-model path (OPENAI_API_KEY).
+langchain-core==1.4.10
+langchain-openai
